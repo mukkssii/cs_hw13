@@ -1,0 +1,16 @@
+E:\ProjectsCs\cs12_hw\cs12_hw\bin\Debug\net10.0\cs12_hw.exe
+E:\ProjectsCs\cs12_hw\cs12_hw\bin\Debug\net10.0\cs12_hw.deps.json
+E:\ProjectsCs\cs12_hw\cs12_hw\bin\Debug\net10.0\cs12_hw.runtimeconfig.json
+E:\ProjectsCs\cs12_hw\cs12_hw\bin\Debug\net10.0\cs12_hw.runtimeconfig.dev.json
+E:\ProjectsCs\cs12_hw\cs12_hw\bin\Debug\net10.0\cs12_hw.dll
+E:\ProjectsCs\cs12_hw\cs12_hw\bin\Debug\net10.0\cs12_hw.pdb
+E:\ProjectsCs\cs12_hw\cs12_hw\obj\Debug\net10.0\cs12_hw.GeneratedMSBuildEditorConfig.editorconfig
+E:\ProjectsCs\cs12_hw\cs12_hw\obj\Debug\net10.0\cs12_hw.AssemblyInfoInputs.cache
+E:\ProjectsCs\cs12_hw\cs12_hw\obj\Debug\net10.0\cs12_hw.AssemblyInfo.cs
+E:\ProjectsCs\cs12_hw\cs12_hw\obj\Debug\net10.0\cs12_hw.csproj.CoreCompileInputs.cache
+E:\ProjectsCs\cs12_hw\cs12_hw\obj\Debug\net10.0\cs12_hw.dll
+E:\ProjectsCs\cs12_hw\cs12_hw\obj\Debug\net10.0\refint\cs12_hw.dll
+E:\ProjectsCs\cs12_hw\cs12_hw\obj\Debug\net10.0\cs12_hw.pdb
+E:\ProjectsCs\cs12_hw\cs12_hw\obj\Debug\net10.0\cs12_hw.genruntimeconfig.cache
+E:\ProjectsCs\cs12_hw\cs12_hw\obj\Debug\net10.0\ref\cs12_hw.dll
+E:\ProjectsCs\cs12_hw\cs12_hw\obj\Debug\net10.0\cs12_hw.csproj.Up2Date
